@@ -56,6 +56,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json && node scripts/build-client.mjs",
+    "prepare": "pnpm build",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "node --test \"test/*.test.ts\" \"test/client/*.test.ts\"",
     "prepublishOnly": "pnpm build"
